@@ -26,7 +26,7 @@
 
 <h2 align="center">Right now</h2>
 
-Iterating on **Stayza** with real users · studying system design and cloud deployment · open to internships and collaborations · also building [course-file-organizer](https://github.com/rehmanoncloud9/course-file-organizer) and [CarRent](https://github.com/rehmanoncloud9/CarRent)
+Iterating on **Stayza** with real users · building **Madad** (offline study room), **CampusFlow** (Android) and **DukaanOS** · shipping **SnapType** (open source) · studying system design and cloud deployment · open to software engineering internships and collaborations
 
 <sub>Google Antigravity National Hackathon (AI Seekho 2026) · Leadership Training, Punjab Boy Scouts Association</sub>
 
