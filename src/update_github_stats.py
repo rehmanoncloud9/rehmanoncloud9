@@ -110,8 +110,12 @@ def validate(data: dict) -> dict:
     days = data.get("days") or []
     if not days:
         raise ValueError("github-activity.json has empty 'days'")
-    if sum(days) != int(data["totalContributions"]):
-        raise ValueError(f"days sum ({sum(days)}) != totalContributions ({data['totalContributions']})")
+    # GitHub's contributionCalendar.totalContributions can slightly exceed sum(contributionDays)
+    # (e.g. boundary/restricted contributions rolled into the total).
+    if int(data["totalContributions"]) < sum(days):
+        raise ValueError(
+            f"totalContributions ({data['totalContributions']}) < days sum ({sum(days)})"
+        )
     if max(days) != int(data["peakDayCount"]):
         raise ValueError(f"days max ({max(days)}) != peakDayCount ({data['peakDayCount']})")
     return data
