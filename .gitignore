@@ -17,6 +17,8 @@ Thumbs.db
 # Build/Dist directories
 dist/
 build/
+__pycache__/
+*.pyc
 
 # Local/IDE configs
 .claude/
